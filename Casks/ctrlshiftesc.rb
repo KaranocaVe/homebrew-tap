@@ -1,9 +1,9 @@
 cask "ctrlshiftesc" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.14.4"
-  sha256 arm:   "668228e9258249a7a835ca719cc45d8692e3fa1b35afdabb8735a7f4cfcb45c3",
-         intel: "04bd2075d8385432cd2cebfee9e9b6b954794145955de62711f529eff8416976"
+  version "0.14.5"
+  sha256 arm:   "5fff409e387dbc5b5c67fc68e97e2a9347f9e6b072c3553bfca04f6f1f955f81",
+         intel: "5d1ea5a37f6cd839e63b327886b25c2e9ac23c5260e1d25abe57bba971629597"
 
   url "https://github.com/KaranocaVe/CtrlShiftEsc/releases/download/v#{version}/CtrlShiftEsc-osx-#{arch}.dmg"
   name "CtrlShiftEsc"
