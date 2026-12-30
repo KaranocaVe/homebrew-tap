@@ -1,21 +1,29 @@
-# KaranocaVe Homebrew Tap
+# karanocave/homebrew-tap
 
-Official Homebrew Tap for [CtrlShiftEsc](https://github.com/KaranocaVe/CtrlShiftEsc) — Windows 11 Task Manager for macOS.
+Personal [Homebrew](https://brew.sh) tap for KaranocaVe's macOS apps and CLI tools.
 
-## Install
+## Usage
 
 ```bash
-brew install --cask karanocave/tap/ctrlshiftesc
+brew tap karanocave/tap
 ```
 
-## Upgrade
+Or install directly without tapping first:
 
 ```bash
-brew upgrade --cask ctrlshiftesc
+brew install --cask karanocave/tap/<cask>
 ```
 
-## Uninstall
+## Casks
+
+| Cask | Description | Install |
+| --- | --- | --- |
+| [`ctrlshiftesc`](https://github.com/KaranocaVe/CtrlShiftEsc) | Windows 11 Task Manager for macOS | `brew install --cask karanocave/tap/ctrlshiftesc` |
+
+## Maintenance
 
 ```bash
-brew uninstall --cask ctrlshiftesc
+brew update
+brew upgrade --cask <cask>
+brew uninstall --cask <cask>
 ```
